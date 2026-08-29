@@ -129,7 +129,7 @@ nav.pagination a::before {
 }
 footer {
   color: #9d9daf;
-  font-size: 10px;
+  font-size: 0.7rem;
   text-align: center;
   margin-top: 1rem;
   margin-bottom: 1rem;
@@ -158,7 +158,7 @@ html {
 }
 body {
   color: #333;
-  font-family: Noto Serif, "Noto Serif SC", serif;
+  font-family: Noto Serif, serif;
   font-style: normal;
   font-optical-sizing: auto;
   font-size: 16px;
@@ -167,7 +167,8 @@ body {
   line-height: 1.5;
   margin: 0 auto;
   padding: 0 25px;
-  width: 800px;
+  width: 100%;
+  max-width: 800px;
   height: 100%;
   overflow: visible;
 }
@@ -175,13 +176,16 @@ h1 {
   margin: 1px 0 1px;
   font-size: 24px;
   color: #2841bd;
+  font-family: Noto Serif, "Noto Serif SC", serif;
 }
 h2 {
   font-size: 20px;
+  font-family: Noto Serif, "Noto Serif SC", serif;
 }
 h3 {
   font-size: 18px;
   color: #737373;
+  font-family: Noto Serif, "Noto Serif SC", serif;
 }
 a {
   color: #2841bd;
