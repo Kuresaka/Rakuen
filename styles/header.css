@@ -1,8 +1,9 @@
 body > header {
   margin-bottom: 10px;
-  font-weight: 600;
+  font-weight: 700;
   border-bottom: 1px solid slightly-light-color;
   float: right;
+  font-family: Noto Serif, "Noto Serif SC", serif;
 }
 body > header ul {
   padding: 0;
